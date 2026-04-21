@@ -1,0 +1,37 @@
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: Arial, sans-serif;
+}
+
+.retour {
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  color: #2E5090;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.retour:hover {
+  text-decoration: underline;
+}
+
+.titre {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+.info {
+  color: #666;
+  margin-bottom: 0.5rem;
+}
+
+.synopsis {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin: 1.5rem 0;
+}
+.carte:hover {
+  border: 2px solid #f5c518;
+  cursor: pointer;
+}

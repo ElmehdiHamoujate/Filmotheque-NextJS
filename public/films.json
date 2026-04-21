@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "titre": "Inception",
+    "realisateur": "Christopher Nolan",
+    "genre": "Science-fiction",
+    "annee": 2010,
+    "note": 4.8,
+    "synopsis": "Un voleur spécialisé dans l'extraction de secrets à travers les rêves reçoit une mission impossible : implanter une idée dans l'esprit d'un homme d'affaires.",
+    "image": "🎬"
+  },
+  {
+    "id": 2,
+    "titre": "Intouchables",
+    "realisateur": "Olivier Nakache",
+    "genre": "Comédie",
+    "annee": 2011,
+    "note": 4.7,
+    "synopsis": "Un aristocrate tétraplégique engage comme aide à domicile un jeune de banlieue, et une amitié improbable naît entre les deux hommes.",
+    "image": "🎬"
+  },
+  {
+    "id": 3,
+    "titre": "Le Parrain",
+    "realisateur": "Francis Ford Coppola",
+    "genre": "Drame",
+    "annee": 1972,
+    "note": 4.9,
+    "synopsis": "L'histoire de la famille Corleone, une puissante dynastie mafieuse de New York, et la transformation de Michael Corleone en nouveau parrain.",
+    "image": "🎬"
+  },
+  {
+    "id": 4,
+    "titre": "Matrix",
+    "realisateur": "Lana Wachowski",
+    "genre": "Science-fiction",
+    "annee": 1999,
+    "note": 4.6,
+    "synopsis": "Un programmeur découvre que la réalité telle qu'il la connaît est une simulation créée par des machines, et rejoint la résistance humaine.",
+    "image": "🎬"
+  },
+  {
+    "id": 5,
+    "titre": "La Vie est belle",
+    "realisateur": "Roberto Benigni",
+    "genre": "Drame",
+    "annee": 1997,
+    "note": 4.8,
+    "synopsis": "Un père utilise son imagination pour protéger son fils des horreurs d'un camp de concentration en transformant leur épreuve en jeu.",
+    "image": "🎬"
+  },
+  {
+    "id": 6,
+    "titre": "Le Dîner de cons",
+    "realisateur": "Francis Veber",
+    "genre": "Comédie",
+    "annee": 1998,
+    "note": 4.3,
+    "synopsis": "Chaque semaine, un groupe d'amis organise un dîner où chacun doit amener un invité remarquablement naïf. Mais le con de la soirée va tout bouleverser.",
+    "image": "🎬"
+  },
+  {
+    "id": 7,
+    "titre": "Mad Max: Fury Road",
+    "realisateur": "George Miller",
+    "genre": "Action",
+    "annee": 2015,
+    "note": 4.5,
+    "synopsis": "Dans un désert post-apocalyptique, une guerrière rebelle s'allie à un prisonnier pour fuir un tyran et traverser les terres désolées.",
+    "image": "🎬"
+  },
+  {
+    "id": 8,
+    "titre": "John Wick",
+    "realisateur": "Chad Stahelski",
+    "genre": "Action",
+    "annee": 2014,
+    "note": 4.4,
+    "synopsis": "Un ancien tueur à gages reprend du service pour se venger après qu'un groupe de malfaiteurs ait volé sa voiture et tué son chien.",
+    "image": "🎬"
+  }
+]

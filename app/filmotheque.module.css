@@ -1,0 +1,120 @@
+.page { 
+    min-height: 100vh; 
+    background: #0f1117; 
+    color: #fff; 
+    font-family: sans-serif; 
+}
+.header {
+  background: linear-gradient(135deg, #0f172a, #1e3a5f);
+  border-radius: 16px;
+  margin: 20px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;   
+  align-items: center; text-align: center; 
+}
+.titre { 
+    font-size: 2.5rem; 
+    font-weight: 800; 
+    color: #f5c518; 
+    margin: 0; 
+}
+.sousTitre { 
+    color: #aaa; 
+    margin: 0.5rem 0 0; 
+}
+.main { 
+    max-width: 1200px; 
+    margin: 0 auto; 
+    padding: 2rem; 
+}
+.recherche { 
+    display: block;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%; padding: 1rem 1.5rem; 
+    border-radius: 2rem; 
+    border: 1px solid #2a2f3e; 
+    background: #1a1f2e; 
+    color: #fff; 
+    font-size: 1rem; 
+    margin-bottom: 1.5rem; 
+    box-sizing: border-box; 
+}
+.genres { 
+    display: flex; 
+    gap: 0.75rem; 
+    flex-wrap: wrap; 
+    margin-bottom: 1.5rem; 
+    justify-content: center;
+}
+.genre { 
+    padding: 0.5rem 1.25rem; 
+    border-radius: 2rem; 
+    border: 1px solid #2a2f3e; 
+    background: transparent; 
+    color: #aaa; 
+    cursor: pointer; 
+}
+.genreActif { 
+    padding: 0.5rem 1.25rem; 
+    border-radius: 2rem; 
+    border: none; 
+    background: #f5c518; 
+    color: #000; 
+    font-weight: 700; 
+    cursor: pointer; 
+}
+.compteur { 
+    color: #aaa; 
+    margin-bottom: 1.5rem; 
+    text-align: center;
+}
+.grille { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); 
+    gap: 1.5rem; 
+}
+.carte { 
+    background: #1a1f2e; 
+    border-radius: 1rem; 
+    padding: 1.5rem; border: 1px solid #2a2f3e; 
+    display: flex; flex-direction: column; 
+    gap: 0.5rem; 
+}
+.carteImage { font-size: 3rem; }
+.carteTitre { font-size: 1.2rem; font-weight: 700; margin: 0; }
+.carteRealisateur { 
+    color: #f5c518; font-size: 0.9rem; 
+}
+.carteAnnee { color: #aaa; font-size: 0.85rem; }
+.carteBadge { display: inline-block; background: #16213e; color: #7eb8f7; 
+    padding: 0.2rem 0.75rem; border-radius: 1rem; font-size: 0.8rem; width: fit-content; 
+}
+.carteNote { 
+    color: #f5c518; 
+    font-size: 1.1rem; 
+}
+.carteSynopsis { color: #aaa; 
+    font-size: 0.85rem; 
+    line-height: 1.5; 
+    flex: 1; 
+}
+.boutonARegarder { 
+    margin-top: 0.5rem; padding: 0.6rem 1rem; border-radius: 0.5rem; border: 1px solid #2a2f3e; background: #0f1117; 
+    color: #fff; 
+    cursor: pointer; font-size: 0.9rem; 
+}
+.boutonARegarderActif { 
+    margin-top: 0.5rem; padding: 0.6rem 1rem; border-radius: 0.5rem; 
+    border: none; background: #f5c518; 
+    color: #000; font-weight: 700; 
+    cursor: pointer; 
+    font-size: 0.9rem; }
+.aucunFilm { 
+    text-align: center; 
+    color: #aaa; 
+    padding: 3rem; 
+    grid-column: 1/-1; 
+}
